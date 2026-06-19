@@ -1,0 +1,33 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+env/
+venv/
+backend/env/
+backend/venv/
+
+# Environment Variables
+.env
+backend/.env
+
+# ==========================
+# Next.js
+# ==========================
+frontend/node_modules/
+frontend/.next/
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# OS
+# ==========================
+.DS_Store
+Thumbs.db
